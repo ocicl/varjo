@@ -2,8 +2,9 @@
 
 Common Lisp to GLSL Compiler.
 
-|---------+---------------------------------------------|
-| source  | git:https://github.com/cbaggers/varjo.git  |
-| commit  | 92f9c75                                     |
-| systems | varjo                                       |
-|---------+---------------------------------------------|
+|---------+-------------------------------------------|
+| source  | git:https://github.com/cbaggers/varjo.git |
+| commit  | 68132f7                                   |
+| systems | varjo                                     |
+|---------+-------------------------------------------|
+-------|
